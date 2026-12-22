@@ -20,8 +20,6 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--o2);outline-offset:3px}
 .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-
-/* nawigacja */
 nav{position:sticky;top:0;z-index:20;background:#0d0d11d9;backdrop-filter:blur(12px);border-bottom:2px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
 .brand{display:flex;align-items:center;gap:14px;font:400 .72rem var(--px)}
@@ -31,8 +29,6 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .links a:not(.btn){transition:color .2s}
 .links a:not(.btn):hover{color:var(--o)}
 .tg{display:none;width:44px;height:44px;place-items:center;background:none;border:2px solid var(--line);color:var(--o);font:700 1.1rem var(--mono);cursor:pointer}
-
-/* przyciski */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;font:700 .9rem var(--mono);color:#140800;background:var(--o);border:2px solid var(--o);box-shadow:4px 4px 0 #ff6b0059;cursor:pointer;transition:transform .15s,box-shadow .15s,background .2s}
 .btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #ff6b006b,0 0 30px #ff6b0066}
 .btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #ff6b006b}
